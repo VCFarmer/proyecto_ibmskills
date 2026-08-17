@@ -1,3 +1,2 @@
 # proyecto_ibmskills
-IBM Skills test proyect
-created to explore GitHUB function
+IBM Skills test proyect, created to explore GitHUB function
